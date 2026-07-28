@@ -5,11 +5,8 @@
 <a href="https://www.linkedin.com/in/bhadri09" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:bhadrinath099@gmail.com">
+<a href="mailto:bhadrinathmale@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://github.com/Male-Bhadrinath" target="_blank">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://github.com/Male-Bhadrinath/Male-Bhadrinath/raw/main/bhadri_main.pdf" target="_blank">
   <img src="https://img.shields.io/badge/RESUME-00897B?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
@@ -20,10 +17,12 @@
 
 - 🎓 **Education:** Pursuing B.Sc in AI & ML at **Siva Sivani Degree College**, Secunderabad (2024–2027)
 - 💼 **Experience:** Machine Learning Engineer Intern at **iStudio** (Jan 2026 – Apr 2026)
+- 🤖 **AI Intern:** **Infosys Springboard**
+- 🌟 **Campus Ambassador:** **Student Tribe**
 - 🤖 **Recent Work:** Built and deployed a **Python NLP/ML ChatBot** using NLTK and Scikit-learn
 - 🌱 **Currently Learning:** **SQL**, **Power BI**, and exploring **Data Analytics**
 - 👨‍💻 **Tech Interests:** NLP, Machine Learning, Data Analysis, REST APIs, Streamlit Apps
-- 📫 **Reach Me:** [bhadrinath099@gmail.com](mailto:bhadrinath099@gmail.com)
+- 📫 **Reach Me:** [bhadrinathmale@gmail.com](mailto:bhadrinathmale@gmail.com)
 
 ---
 
@@ -32,6 +31,8 @@
 **[NLP-Based Python ChatBot](https://github.com/Male-Bhadrinath/Python-NLP-ML-ChatBot):** Intelligent chatbot using **Python** and **NLTK** with tokenization, intent recognition, and context-aware response generation — deployed on **Streamlit Community Cloud**.
 
 **[Currency Converter Web App](https://github.com/Male-Bhadrinath/currency-converter):** Full-stack **Streamlit** web app with dark-themed UI, live exchange rates via **REST API**, and multi-currency support.
+
+**[AI Evaluator](https://github.com/Male-Bhadrinath/ai-evaluator):** AI-powered evaluation tool built with **Python**, designed to assess and score responses/outputs using ML/NLP techniques.
 
 ---
 
